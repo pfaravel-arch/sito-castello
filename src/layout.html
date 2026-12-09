@@ -11,6 +11,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/sito.css?v={{version}}">
+<link rel="stylesheet" href="/assets/css/natale.css?v={{version}}">
+<script>/* veste natalizia dal 1 dicembre al 6 gennaio; ?natale=1 / ?natale=0 per provarla */
+(function(){var d=new Date(),m=d.getMonth(),g=d.getDate(),q=/[?&]natale=([01])/.exec(location.search);
+if(q?q[1]==='1':(m===11||(m===0&&g<=6)))document.documentElement.classList.add('natale');})();</script>
 <meta property="og:title" content="{{title}} | Castello di Silvano Pietra">
 <meta property="og:description" content="{{description}}">
 <meta property="og:image" content="https://www.castellodisilvanopietra.com/assets/img/logo.png">

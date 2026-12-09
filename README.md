@@ -54,6 +54,13 @@ in programma e l'archivio dei passati (dopo la data di fine, o subito se "Chiuso
 `data/eventi.json` resta come riserva: le pagine lo usano solo se il motore non risponde, e al primo
 avvio il motore lo ha importato (con le locandine).
 
+## Veste natalizia
+
+`assets/css/natale.css` vale solo quando `<html>` ha la classe `natale`, che uno script in `src/layout.html`
+aggiunge da solo dal 1 dicembre al 6 gennaio (fascia «Buone Feste», ghirlanda, notte con neve nella home,
+rosso vino al posto del blu guado, augurio nel piè di pagina). Per vederla o nasconderla in altri giorni:
+`?natale=1` / `?natale=0` in fondo all'indirizzo. Il logo non viene modificato.
+
 ## Provare in locale
 
 ```
